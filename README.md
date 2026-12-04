@@ -4,6 +4,24 @@ Colección de juegos educativos creados con IA (Claude y Google AI Studio), junt
 
 **Galería:** https://cley26k.github.io/juegos-matematicos/
 
+## Recursos matemáticos por encargo
+
+Trabajo con LaTeX, revisión de material matemático y recursos educativos con apoyo de IA. Estoy terminando la Licenciatura en Matemáticas orientada a la Educación Secundaria en ISFODOSU.
+
+- **LaTeX:** desde US$25 por hasta 3 páginas legibles y 20 expresiones; PDF y fuente editable, con una revisión de formato.
+- **Revisión matemática:** US$25 por hasta 10 ejercicios aportados por un docente.
+- **Tutoría en español:** US$12 por 45 minutos, sobre un tema concreto.
+
+Para una consulta, escribe a cleyton1905angelo@gmail.com con el tema, la cantidad de material y la fecha deseada. El precio final y el plazo se acuerdan tras revisar el alcance.
+
+**Tres muestras para empezar:** [fracciones](https://cley26k.github.io/juegos-matematicos/juegos/pizza-fraccionaria/), [inecuaciones y porcentajes](https://cley26k.github.io/juegos-matematicos/juegos/puente-de-cristal/), [homomorfismos](https://cley26k.github.io/juegos-matematicos/juegos/algebra-engine/).
+
+**Muestra de documento:** [guía de álgebra con clave comentada, PDF de 2 páginas](muestras/Muestra_Matematica.pdf) · [fuente LaTeX editable](muestras/Muestra_Matematica.tex). Material original de portafolio, creado con asistencia de IA y comprobado algebraicamente.
+
+**English:** Final-year mathematics education student based in the Dominican Republic. I offer LaTeX typesetting, mathematics content review and Spanish-language tutoring. My English level is B1. The games below are AI-assisted portfolio projects with playable examples and demonstration clips.
+
+## Juegos y demostraciones
+
 | Juego | Tema | Nivel | Clips |
 |---|---|---|---|
 | [Sudoku Academy](juegos/sudoku-academy/) | Lógica y razonamiento deductivo | Secundaria en adelante | 8 |
@@ -176,3 +194,4 @@ Los clips se graban con datos de ejemplo cuando hace falta (por ejemplo, un perf
 
 - Coco Conjuntos tiene un podio en línea que necesita su servidor; en esta galería se juega sin conexión.
 - Portero Algebraico usa modelos 3D de Kenney (CC0); sus licencias están en `juegos/portero-algebraico/`.
+

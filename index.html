@@ -10,8 +10,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
 <link rel="stylesheet" href="sitio/estilo.css">
+<link rel="stylesheet" href="sitio/servicios.css">
 </head>
 <body>
+<a class="servicios-acceso" href="#servicios">Servicios</a>
 <a class="salto" href="#archivo">Saltar a los juegos ↓</a>
 <button class="sonido" type="button" aria-pressed="false"><span aria-hidden="true">♪</span> <b>Activar sonido</b></button>
 <canvas id="lienzo" aria-hidden="true"></canvas>
@@ -172,6 +174,21 @@
   </div>
   <section class="archivo" id="archivo">
     <div class="archivo-dentro">
+      <section class="servicios" id="servicios" aria-labelledby="servicios-titulo">
+        <p class="servicios-antetitulo">Recursos para docentes y estudiantes</p>
+        <h2 id="servicios-titulo">Matemáticas claras, listas para usar</h2>
+        <p>Estoy terminando Matemáticas orientada a la Educación Secundaria en ISFODOSU. Creo recursos educativos con apoyo de IA y trabajo con LaTeX y GNU Octave.</p>
+        <div class="servicios-grid">
+          <article><h3>Documentos en LaTeX</h3><p>Desde US$25 por hasta 3 páginas legibles y 20 expresiones. PDF y fuente editable, con una revisión de formato.</p></article>
+          <article><h3>Revisión matemática</h3><p>US$25 por hasta 10 ejercicios aportados por un docente. Revisión de procedimientos, respuestas y claridad.</p></article>
+          <article><h3>Tutoría en español</h3><p>US$12 por una sesión online de 45 minutos sobre un tema concreto de matemáticas.</p></article>
+        </div>
+        <p>Para cotizar, envíame el tema, la cantidad de material y la fecha que necesitas. Confirmaremos el alcance, el precio total y el plazo antes de comenzar.</p>
+        <a class="servicios-contacto" href="mailto:cleyton1905angelo@gmail.com?subject=Consulta%20de%20servicio%20matem%C3%A1tico&amp;body=Hola%2C%20necesito%20ayuda%20con%3A%0ATipo%20de%20recurso%3A%0ACantidad%20de%20p%C3%A1ginas%20o%20preguntas%3A%0AFecha%20deseada%3A%0APresupuesto%3A%0A">Consultar un encargo</a>
+        <p class="servicios-ejemplos">Prueba tres ejemplos: <a href="juegos/pizza-fraccionaria/">fracciones</a>, <a href="juegos/puente-de-cristal/">inecuaciones y porcentajes</a>, <a href="juegos/algebra-engine/">homomorfismos</a>.</p>
+        <p class="servicios-ejemplos"><a href="muestras/Muestra_Matematica.pdf">Ver guía en LaTeX (PDF, 2 páginas)</a> · <a href="muestras/Muestra_Matematica.tex" download>Descargar fuente .tex</a>. Muestra original con clave comentada, creada con asistencia de IA y comprobada algebraicamente.</p>
+        <p class="servicios-nota">Las muestras son proyectos de portafolio creados con apoyo de IA. Explora su mecánica y contenido matemático para elegir el recurso que necesitas.</p>
+      </section>
       <header class="archivo-cab">
         <h2>Ahora te toca jugar</h2>
         <p>Nueve juegos creados con IA (Claude y Google AI Studio) para estudiar el potencial de la gamificación digital en la enseñanza de las matemáticas. Todos se juegan en el navegador y cada mecánica tiene un clip de prueba grabado automáticamente.</p>
@@ -561,3 +578,4 @@
 <script src="sitio/historia.js"></script>
 </body>
 </html>
+
