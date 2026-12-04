@@ -1,5 +1,6 @@
 // Genera index.html (galería para GitHub Pages) y README.md a partir de juegos.json y videos/clips.json.
 const fs = require('fs');
+const servicios = require('./servicios.cjs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const games = JSON.parse(fs.readFileSync(path.join(__dirname, 'juegos.json'), 'utf8'));
@@ -76,8 +77,10 @@ const html = `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap">
 <link rel="stylesheet" href="sitio/estilo.css">
+<link rel="stylesheet" href="sitio/servicios.css">
 </head>
 <body>
+<a class="servicios-acceso" href="#servicios">Servicios</a>
 <a class="salto" href="#archivo">Saltar a los juegos ↓</a>
 <button class="sonido" type="button" aria-pressed="false"><span aria-hidden="true">♪</span> <b>Activar sonido</b></button>
 <canvas id="lienzo" aria-hidden="true"></canvas>
@@ -89,6 +92,7 @@ const html = `<!doctype html>
   </div>
   <section class="archivo" id="archivo">
     <div class="archivo-dentro">
+${servicios.html}
       <header class="archivo-cab">
         <h2>Ahora te toca jugar</h2>
         <p>Nueve juegos creados con IA (Claude y Google AI Studio) para estudiar el potencial de la gamificación digital en la enseñanza de las matemáticas. Todos se juegan en el navegador y cada mecánica tiene un clip de prueba grabado automáticamente.</p>
@@ -120,6 +124,22 @@ const readme = `# Juegos para aprender matemáticas
 Colección de juegos educativos creados con IA (Claude y Google AI Studio), junto con clips de prueba de cada mecánica, para una presentación sobre los resultados y la capacidad de la gamificación digital en la enseñanza de las matemáticas.
 
 **Galería:** https://cley26k.github.io/juegos-matematicos/
+
+## Recursos matemáticos por encargo
+
+Trabajo con LaTeX, revisión de material matemático y recursos educativos con apoyo de IA. Estoy terminando la Licenciatura en Matemáticas orientada a la Educación Secundaria en ISFODOSU.
+
+- **LaTeX:** desde US$25 por hasta 3 páginas legibles y 20 expresiones; PDF y fuente editable, con una revisión de formato.
+- **Revisión matemática:** US$25 por hasta 10 ejercicios aportados por un docente.
+- **Tutoría en español:** US$12 por 45 minutos, sobre un tema concreto.
+
+Para una consulta, escribe a cleyton1905angelo@gmail.com con el tema, la cantidad de material y la fecha deseada. El precio final y el plazo se acuerdan tras revisar el alcance.
+
+**Tres muestras para empezar:** [fracciones](https://cley26k.github.io/juegos-matematicos/juegos/pizza-fraccionaria/), [inecuaciones y porcentajes](https://cley26k.github.io/juegos-matematicos/juegos/puente-de-cristal/), [homomorfismos](https://cley26k.github.io/juegos-matematicos/juegos/algebra-engine/).
+
+**English:** Final-year mathematics education student based in the Dominican Republic. I offer LaTeX typesetting, mathematics content review and Spanish-language tutoring. My English level is B1. The games below are AI-assisted portfolio projects with playable examples and demonstration clips.
+
+## Juegos y demostraciones
 
 | Juego | Tema | Nivel | Clips |
 |---|---|---|---|
@@ -164,3 +184,4 @@ Los clips se graban con datos de ejemplo cuando hace falta (por ejemplo, un perf
 `;
 fs.writeFileSync(path.join(ROOT, 'README.md'), readme);
 console.log('index.html y README.md generados');
+
