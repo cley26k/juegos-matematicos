@@ -1,0 +1,104 @@
+% Muestra original de portafolio. Creada con asistencia de IA.
+% Compilador: pdfLaTeX. No requiere archivos externos.
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[a4paper,margin=1.9cm]{geometry}
+\usepackage{xcolor,fancyhdr,enumitem}
+\usepackage[hidelinks]{hyperref}
+\definecolor{azul}{HTML}{163A50}
+\definecolor{gris}{HTML}{52616A}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[enumerate]{leftmargin=*,itemsep=7pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{gris}{Cleyton De Angelo González Acosta}}
+\fancyhead[R]{\small Muestra de portafolio}
+\fancyfoot[L]{\footnotesize\href{mailto:cleyton1905angelo@gmail.com}{cleyton1905angelo@gmail.com}}
+\fancyfoot[R]{\footnotesize\thepage/2}
+\setlength{\headheight}{15pt}
+\newcommand{\titulo}[1]{{\Large\bfseries\textcolor{azul}{#1}}\par\smallskip}
+\begin{document}
+\titulo{Álgebra con comprobación}
+\textbf{Guía breve de práctica | Nivel secundario}
+
+\textbf{Objetivo.} Resolver ecuaciones y desigualdades, justificar restricciones y comprobar los resultados. Escribe tu procedimiento; una respuesta aislada no muestra cómo razonaste.
+
+\textbf{Ejemplo resuelto: un rectángulo}
+
+El largo de un rectángulo mide 2 cm más que su ancho. Su área es de 48 cm$^2$. Si el ancho es $x$ cm, entonces:
+\begin{align*}
+ x(x+2)&=48, & x&>0,\\
+ x^2+2x-48&=0, & (x+8)(x-6)&=0.
+\end{align*}
+Las soluciones algebraicas son $x=-8$ y $x=6$. La condición $x>0$ descarta $-8$. Por tanto, el ancho mide \textbf{6 cm} y el largo \textbf{8 cm}. Comprobación: $6\cdot8=48$ cm$^2$.
+
+\textbf{Tu turno}
+\begin{enumerate}
+\item Resuelve $3(2x-1)-4=2x+9$ y comprueba por sustitución.
+\vspace{0.75cm}
+\item Resuelve $x^2-10x+24=0$ por factorización. Escribe ambas raíces.
+\vspace{0.75cm}
+\item Resuelve $-3x+6\leq15$. Expresa la solución como desigualdad y como intervalo real.
+\vspace{0.75cm}
+\item Simplifica $\dfrac{x^2-1}{x-1}$. Especifica el dominio de la expresión original. ¿Qué ocurre en $x=1$?
+\vspace{0.75cm}
+\item Resuelve el sistema y comprueba las dos ecuaciones:
+\[
+\begin{cases}
+2x+y=8,\\
+x-y=1.
+\end{cases}
+\]
+\vspace{0.45cm}
+\end{enumerate}
+\textcolor{gris}{\footnotesize Material original de demostración, creado con asistencia de IA y comprobado algebraicamente. No corresponde a un encargo ni a una evaluación de contratación.}
+\newpage
+\titulo{Clave comentada para el docente}
+\textbf{Respuestas, comprobaciones y errores frecuentes}
+
+\begin{enumerate}
+\item \textbf{Ecuación lineal.}
+\[
+6x-3-4=2x+9 \quad\Longrightarrow\quad 4x=16 \quad\Longrightarrow\quad \boxed{x=4}.
+\]
+Comprobación: el lado izquierdo vale $3(8-1)-4=17$ y el derecho $8+9=17$.\par
+\textit{Observar:} distribuir el 3 a los dos términos del paréntesis.
+
+\item \textbf{Ecuación cuadrática.}
+\[
+x^2-10x+24=(x-4)(x-6),\qquad \boxed{x=4\ \text{o}\ x=6}.
+\]
+Los factores dan suma $-10$ y producto $24$. Comprobaciones: $16-40+24=0$ y $36-60+24=0$.\par
+\textit{Observar:} aplicar la propiedad del producto nulo y conservar las dos raíces.
+
+\item \textbf{Desigualdad.}
+\[
+-3x+6\leq15\quad\Longrightarrow\quad -3x\leq9\quad\Longrightarrow\quad
+\boxed{x\geq-3}.
+\]
+Intervalo: $\boxed{[-3,+\infty)}$. Al dividir por un número negativo se invierte la desigualdad. En la frontera, $-3(-3)+6=15$. Además, $x=0$ satisface la desigualdad y $x=-4$ no la satisface.
+
+\item \textbf{Fracción algebraica y dominio.}
+\[
+\frac{x^2-1}{x-1}=\frac{(x-1)(x+1)}{x-1}=\boxed{x+1},\qquad
+\boxed{x\in\mathbb{R}\setminus\{1\}}.
+\]
+La cancelación solo es válida cuando $x-1\ne0$. La expresión original no está definida en $x=1$, aunque $x+1$ sí lo esté.\par
+\textit{Observar:} simplificar una expresión no elimina sus restricciones originales.
+
+\item \textbf{Sistema lineal.} Al sumar las ecuaciones se obtiene $3x=9$. Luego $x=3$ y, usando $x-y=1$, se obtiene $y=2$.
+\[
+\boxed{(x,y)=(3,2)},\qquad 2(3)+2=8,\qquad 3-2=1.
+\]
+\textit{Observar:} comprobar la pareja en ambas ecuaciones, no solo en una.
+\end{enumerate}
+
+\medskip\hrule\smallskip
+\textbf{Qué demuestra esta muestra.} Ecuaciones alineadas, notación consistente, restricciones de dominio, unidades y una clave con comprobaciones. El archivo fuente puede adaptarse a una guía del cliente tras acordar su alcance.
+
+\textcolor{gris}{\footnotesize Muestra de portafolio creada con asistencia de IA; no implica validación de un centro educativo ni resultados de aprendizaje medidos.}
+\end{document}
